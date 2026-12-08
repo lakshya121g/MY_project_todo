@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne — Cozy Project To-Do Studio",
+  "description": "A cozy obsidian-black project task planner with pill-shaped task hubs, deeply nested priority checklists, progress tracking, animated completion stickers, and AI format import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
